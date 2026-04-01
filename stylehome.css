@@ -1,0 +1,247 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    color: white;
+    background-image: url("shanellepanget.jpg");
+    background-size: cover;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #fff;
+    font-size: 30px;
+}
+.logo {
+    font-weight: bold;
+    font-size: 50px;
+    color:black;
+}
+
+nav a {
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.btn-get-started {
+    background-color: rgb(5, 209, 245);
+    border: none;
+    padding: 1px 1px;
+    border-radius: 10px;
+    font-weight:bold;
+    cursor:pointer;
+    text-decoration: none;
+}
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #667;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero Section */
+.hero-card {
+    background: url("bg.avif");
+    border-radius: 20px;
+    padding: 60px 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    margin-bottom: 50px;
+    margin-top: 50px;
+    position: relative;
+    background-size: cover  ;
+    text-align: justify
+    
+}
+
+.hero-content h1{
+    font-size: 200px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: #00d2d3;
+
+}
+
+/* News Bar */
+.news-bar {
+    background: white;
+    border-radius: 10px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    color:black;
+    font-weight: bold;
+    text-decoration: none;
+    
+}
+.news-bar a{
+   text-decoration: none;
+   color: black;
+   background-color: #00d2d3;
+   border-radius: 10px;
+   padding: 10px;
+}
+/* Partner Section */
+.partner-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    padding: 40px;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background: url("bg.avif");
+    background-size: cover;
+    font-size: 25px;
+    margin: 10px;
+    
+    
+}
+
+.highlight { color: rgb(19, 122, 240); }
+
+.batman h2 { font-size: 2rem; }
+
+.partner-image img {
+    width: 500px;
+    border-radius: 20px;    
+}
+
+
+
+/* Buttons */
+.btn-outline {
+    border: 1px solid white;
+    background: transparent;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+
+    .hero-content h1 { font-size: 2rem; }
+    .image-stack { height: 250px; }
+
+
+.batman{
+    font-size: 50px;
+ color:white;
+ text-align: center;
+ font-weight: bold;
+ margin-bottom: 50px;
+}
+
+.info-columns{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    color:#00d2d3
+
+}
+
+.column{
+   
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    transition: transform 0.5s ease-in-out;
+    text-align: center;
+}
+
+.column:hover{
+    transform: scale(1.05);
+}
+.column h1{
+    margin-bottom: 10px;
+}
+.mission{
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+}
+.missiontoo{
+    color: white;
+    font-size: 30px;
+}
+.columnone{
+    background: url("bg.avif");
+    font-size: 20px;
+    padding:30px;
+   color: white;
+}
+.columntwo{
+    background: url("bg.avif");
+    font-size: 20px;
+    padding:30px;
+    color: white;
+}
+.columnthree{
+    background: url("bg.avif");
+    font-size: 20px;
+    padding:30px;
+    color: white;
+}
+.partner-textone{ 
+    padding:20px;
+    font-size: 30px;
+}
+.partner-sectionone{
+   display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    padding:50px 0;
+    align-items: center;
+    background-repeat: no-repeat;
+    background: url("bg.avif");
+    background-size: cover;
+    margin: 40px;
+}
+.partner-imagetwo{
+    width: 1000px;
+    border-radius: 20px;    
+}
+.partner-textone{
+    font-size: 30px;
+}
+
+.hero-content img{
+    width:100%;
+    margin-bottom: 30px;
+}
+.partner-textone a{
+    color: white;
+    background-color: #00d2d3;
+    font-weight: bold;
+}
+.columnone a{
+    color: white;
+    background-color: #00d2d3;
+    font-weight: bold;
+}
+
+.columntwo a{
+    color: white;
+    background-color: #00d2d3;
+    font-weight: bold;
+}
+
+.columnthree a{
+color: white;
+    background-color: #00d2d3;
+    font-weight: bold;
+}
